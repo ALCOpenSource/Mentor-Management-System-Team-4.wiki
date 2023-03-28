@@ -106,7 +106,7 @@ Program Assistants assist the program managers in the execution of a learning pr
 Mentors are volunteers who interact directly with the learners with the sole responsibility of unblocking them and encouraging them to meet learning goals. Usually, we have a mentor to a group of 10 -20 learners.
 
 ## Contributors Guidelines
-You should take these steps to get ready to start contributing to the project.
+You should take these steps so you can start contributing to the project.
 
  1. Go through the README.
  2. Go through the Issue Tracker Board for your project.            
@@ -116,3 +116,19 @@ You should take these steps to get ready to start contributing to the project.
 5. Create your branch from develop branch (Ref. README). [How to create a branch](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-branches)
 6. Code and submit a PR.
 7. Move the issue to the Issue Tracker Board, e.g., Todo, In-progress and Done
+
+## Project Deliverables: (10 weeks)
+
+* 1st Sprint (2 weeks): ADMIN - AUTH | DASHBOARD | PROFILE | SETTINGS
+
+* 2nd Sprint (2 weeks): 1. ADMIN - MESSAGES | CHATS | DISCUSSION FORUM
+                       2. ADMIN - REPORTS | TASKS
+
+* 3rd Sprint (2 weeks): 1. ADMIN - MENTORS
+                       2, ADMIN - MENTOR MANAGERS
+
+* 4th Sprint (2 weeks): ADMIN - PROGRAMS | CRITERIA SETUP
+
+* 5th Sprint (2 weeks): 1. ADMIN - APPROVAL REQUESTS
+                        2. ADMIN - NOTIFICATION | SEARCH
+                        3.  ADMIN - CERTIFICATES
